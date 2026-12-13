@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 360" width="1160" height="360">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@900&amp;family=Plus+Jakarta+Sans:wght@700&amp;display=swap');
+    </style>
+    <linearGradient id="wiiGradC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B98FF"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="woohGradC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="swooshGradC" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF8A3D"/>
+      <stop offset="48%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <filter id="textShadowC" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#090C16" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+
+  <!-- Circular Icon on Left -->
+  <g transform="translate(24, 24) scale(0.61)">
+    
+  <defs>
+    <radialGradient id="bgGrad" cx="38%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#242E59"/>
+      <stop offset="58%" stop-color="#141A35"/>
+      <stop offset="100%" stop-color="#0B0F1F"/>
+    </radialGradient>
+    <!-- Vibrant multi-stop ring gradient avoiding muddy cyan->coral midpoint -->
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="45%" stop-color="#7C8CFF"/>
+      <stop offset="76%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#FF8A3D"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF8A3D"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#202C59"/>
+      <stop offset="100%" stop-color="#101730"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C8CFF"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Circular Medallion -->
+  <circle cx="256" cy="256" r="224" fill="url(#bgGrad)"/>
+  <circle cx="256" cy="256" r="224" fill="none" stroke="url(#ringGrad)" stroke-width="18"/>
+  <circle cx="256" cy="256" r="203" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2.5"/>
+
+  <!-- Kinetic Motion Swooshes (Top-Left Sky/Cyan, Bottom-Right Orange/Pink) -->
+  <path d="M 98 224 A 160 160 0 0 1 254 96" fill="none" stroke="url(#cyanGrad)" stroke-width="24" stroke-linecap="round" filter="url(#softGlow)"/>
+  <path d="M 132 236 A 126 126 0 0 1 250 129" fill="none" stroke="#38BDF8" stroke-opacity="0.72" stroke-width="15" stroke-linecap="round"/>
+
+  <path d="M 414 288 A 160 160 0 0 1 258 416" fill="none" stroke="url(#coralGrad)" stroke-width="24" stroke-linecap="round" filter="url(#softGlow)"/>
+  <path d="M 380 276 A 126 126 0 0 1 262 383" fill="none" stroke="#FF8A3D" stroke-opacity="0.75" stroke-width="15" stroke-linecap="round"/>
+
+  <!-- 4-Player Accent Sparks (Green & Pink completing Sky & Orange) -->
+  <circle cx="380" cy="142" r="13" fill="#34D399"/>
+  <circle cx="132" cy="370" r="13" fill="#F472B6"/>
+
+  <!-- Tilted Motion Phone Controller -->
+  <g transform="rotate(-22 256 256)">
+    <rect x="196" y="142" width="128" height="236" rx="30" fill="#060812" fill-opacity="0.55"/>
+    <rect x="192" y="138" width="128" height="236" rx="30" fill="#F2F4F8"/>
+    <rect x="204" y="152" width="104" height="208" rx="20" fill="url(#screenGrad)"/>
+    <rect x="237" y="162" width="38" height="6" rx="3" fill="#64748B"/>
+
+    <!-- Motion Aim / Arcade Pulse Emblem on Screen -->
+    <circle cx="256" cy="252" r="38" fill="#7C8CFF" fill-opacity="0.18" stroke="url(#pulseGrad)" stroke-width="5"/>
+    <path d="M 256 222 L 282 252 L 256 282 L 230 252 Z" fill="url(#pulseGrad)"/>
+    <circle cx="256" cy="252" r="9.5" fill="#F2F4F8"/>
+
+    <!-- Motion Wave Lines on Screen -->
+    <path d="M 229 201 Q 256 188 283 201" fill="none" stroke="#22D3EE" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 229 303 Q 256 316 283 303" fill="none" stroke="#FF8A3D" stroke-width="6" stroke-linecap="round"/>
+
+    <rect x="232" y="344" width="48" height="6.5" rx="3.25" fill="#7C8CFF"/>
+  </g>
+
+  </g>
+
+  <!-- Wordmark + Tagline optically balanced on Right -->
+  <g transform="translate(364, 0)">
+    <path d="M 412 58 Q 528 20 644 64" fill="none" stroke="url(#swooshGradC)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 456 80 Q 536 52 614 81" fill="none" stroke="#22D3EE" stroke-opacity="0.78" stroke-width="6.5" stroke-linecap="round"/>
+    <circle cx="666" cy="70" r="8" fill="#FF8A3D"/>
+
+    <g filter="url(#textShadowC)">
+      <text x="368" y="194" text-anchor="middle" font-family="'Outfit', system-ui, sans-serif" font-weight="900" font-size="160" letter-spacing="-4" stroke="#0E111B" stroke-width="14" stroke-linejoin="round" paint-order="stroke fill">
+        <tspan fill="url(#wiiGradC)">wii</tspan><tspan fill="url(#woohGradC)">wooh</tspan>
+      </text>
+    </g>
+
+    <rect x="48" y="232" width="640" height="54" rx="27" fill="#13182E" stroke="#7C8CFF" stroke-width="2.5"/>
+    <circle cx="86" cy="259" r="6.5" fill="#FF8A3D"/>
+    <circle cx="650" cy="259" r="6.5" fill="#34D399"/>
+    <text x="368" y="267" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="21" letter-spacing="4.5" fill="#F2F4F8">
+      YOUR PHONE IS THE CONTROLLER
+    </text>
+  </g>
+</svg>
